@@ -1,5 +1,3 @@
-# CLDR Packages
-
 To get an idea of how the CLDR JSON data is organised within [unicode-cldr][], please have a look at this project: [cldr-json][]. It basically consists of a readme file which lays it out.
 
 ## Package Organisation
