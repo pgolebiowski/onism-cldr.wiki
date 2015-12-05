@@ -15,7 +15,7 @@ Standard packages contain data for localisation. These packages have both their 
 * [cldr-numbers][]
 * [cldr-units][]
 
-An efficient optimisation is being performed for all the standard packages. For more inform
+An efficient optimisation is being performed for all the standard packages. For more information see [package parsing](https://github.com/pgolebiowski/Onism.Cldr/wiki/CLDR-Packages#package-parsing) below.
 
 ### 2. Supplemental
 There is just one package of this type: [cldr-core][]. It contains supplementary information about locales. Everything is provided in English. As for the relevant files, there are stored in: `supplemental/*.json`, `availableLocales.json`, and `defaultContent.json`.
