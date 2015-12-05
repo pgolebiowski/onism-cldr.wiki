@@ -1,4 +1,4 @@
-* [CLDR Packages]
+* **[CLDR Packages]**
     * [Package organisation]
     * [Package parsing]
 
