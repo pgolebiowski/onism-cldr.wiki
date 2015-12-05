@@ -4,7 +4,7 @@ To get an idea of how the CLDR JSON data is organised within [unicode-cldr][], p
 
 ## Package Organisation
 
-The CLDR is large and its structure may be hard to understand. I will try my best to shed some light on how it is organised, taking into account the way the parsing is implemented.
+The CLDR is large and its structure may be hard to understand. I will try my best to shed some light on how it has been organised by Unicode.
 
 ### 1. Standard
 Standard packages contain data for localisation. These packages have both their "full" and "modern" variant. Each package has `main` directory. All the relevant files are located in `main/**/*.json`.
