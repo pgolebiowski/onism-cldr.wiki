@@ -25,6 +25,9 @@ There is just one package of this type: [cldr-segments-modern] package (yes, onl
 
 The structure of the [cldr-segments-modern] package is similar to those of the **standard** type. Therefore a similar modification is being performed.
 
+## Data Structure
+Unicode uses four types of JSON tokens: `Object`, `Property`, `Array`, and `String`. However, in case of all the **standard** packages, they consist exclusively of: `Object`, `Property`, and `String`.
+
 ## Package parsing
 Once downloaded, each package is being parsed in order to create a more efficient structure - in terms of memory and data retrieval.
 
