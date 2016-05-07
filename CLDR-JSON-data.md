@@ -5,7 +5,7 @@ Note from [Unicode's site](http://cldr.unicode.org/development/development-proce
 ## Getting CLDR JSON data
 There are three ways to get CLDR data in JSON format:
 
-  1. **GitHub** - download packages ([repositories][unicode-cldr] directly.
+  1. **GitHub** - download packages ([repositories][unicode-cldr]) directly.
 
   2. **NPM / bower** - see the [specs][cldr-json-installation] to get guidelines on obtaining packages using [NPM](https://www.npmjs.com) or [bower](http://bower.io).
 
