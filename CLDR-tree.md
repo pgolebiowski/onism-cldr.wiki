@@ -8,8 +8,8 @@ In Onism, this tree is represented by `CldrTree`.
 #### Every file
 In the `CldrTree`, no file metadata is stored. Information on the CLDR version number can be accessed via `CldrData` object. Information like file revision number is discarded.
 
-#### Each `main.*`
-Each node `main.{locale}.{data}` is moved higher to `main.{data}`.
+#### Every `main.*`
+Each node `main.{locale}.{data}` is moved higher to `{data}` (right under the root).
 
 ## Traversing
 See [CLDR tree path](CLDR-tree-path).
