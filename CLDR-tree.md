@@ -12,4 +12,4 @@ In the `CldrTree`, no file metadata is stored. Information on the CLDR version n
 Each node `main.{locale}.{data}` is moved higher to `main.{data}`.
 
 ## Traversing
-See [CLDR tree path](../CLDR-tree-path).
+See [CLDR tree path](CLDR-tree-path).
