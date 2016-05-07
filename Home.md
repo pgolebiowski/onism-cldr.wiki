@@ -7,4 +7,4 @@ Welcome to the Onism.Cldr wiki!
 ## Formats
 * [CLDR tree](CLDR-tree)
 * [CLDR tree path](CLDR-tree-path)
-* [Patterns]()
+* [Patterns](Patterns)
