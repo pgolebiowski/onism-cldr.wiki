@@ -21,14 +21,13 @@ We wish to include only Hebrew month names, so everything else will be excluded.
 ```csharp
 var inputDirectory = @"\hebrew";
 var outputFile = @"\some\file.bin";
-var patternsCollection = PatternCollection.Parse(new[]
-{
-    "*",
-    "!main.*.dates.calendars.hebrew.months"
-});
+var patterns = new PatternCollectionBuilder()
+    .Exclude("*")
+    .Include("main.*.dates.calendars.hebrew.months")
+    .Build();
 
 var builder = new CldrDataBuilder();
-var data = builder.Build(inputDirectory, patternsCollection);
+var data = builder.Build(inputDirectory, patterns);
 
 data.WriteToFile(outputFile);
 ```

@@ -5,9 +5,12 @@ You need to get a set of [CLDR JSON files][cldr-json-data]. These files can be o
 Building a binary file of subsetted CLDR data is as simple as that:
 
 ```csharp
-var patternsCollection = "your patterns";
 var inputDirectory = @"/some/directory";
 var outputFile = @"/some/file.bin";
+var patterns = new PatternCollectionBuilder()
+    .Exclude("*")
+    .Include("some path")
+    .Build();
 
 var builder = new CldrDataBuilder();
 
@@ -15,7 +18,7 @@ var data = builder.Build(inputDirectory, patterns);
 data.WriteToFile(outputFile);
 ```
 
-The `patternsCollection` is a list of patterns specifying a subset of JSON data that Onism should exclude. For information on the format, see [this section][patterns].
+The `patterns` is a list of patterns specifying a subset of JSON data that Onism should exclude. For information on the format, see [this section][patterns].
 
 The `inputDirectory` contains CLDR JSON files, as described in the prerequisites section above.
 
