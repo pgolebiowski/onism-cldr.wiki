@@ -28,11 +28,10 @@ Once the binary file was built, you can load it into memory and consume its cont
 ```csharp
 var inputFile = @"/some/file.bin";
 var pathToNode = "simple.json.path";
-var locale = new CldrLocale
-{
-    Language = "en",
-    Territory = "GB"
-};
+var enGB = new CldrLocale(
+    language: "en",
+    territory: "GB"
+);
 
 var data = CldrData.LoadFromFile(inputFile);
 var result = data.Tree.SelectNode(pathToNode)[locale];
