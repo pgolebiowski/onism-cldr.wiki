@@ -34,7 +34,7 @@ var enGB = new CldrLocale(
 );
 
 var data = CldrData.LoadFromFile(inputFile);
-var result = data.Tree.SelectNode(pathToNode)[locale];
+var result = data.Tree.SelectNode(pathToNode).GetValue(locale);
 ```
 
 The `inputFile` is a path to the previously built binary file.

@@ -44,7 +44,7 @@ var locale = new CldrLocale
     Territory = "GB"
 };
 
-var value = data.Tree.SelectNode(path)[locale];
+var value = data.Tree.SelectNode(path).GetValue(locale);
 Console.WriteLine(value);
 ```
 
