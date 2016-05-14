@@ -38,11 +38,10 @@ Right now the created file contains serialized data of Hebrew month names, in ev
 ```csharp
 var data = CldrData.LoadFromFile(outputFile);
 var path = "dates.calendars.hebrew.months.format.abbreviated.1";
-var locale = new CldrLocale
-{
-    Language = "en",
-    Territory = "GB"
-};
+var enGB = new CldrLocale(
+    language: "en",
+    territory: "GB"
+);
 
 var value = data.Tree.SelectNode(path).GetValue(locale);
 Console.WriteLine(value);
