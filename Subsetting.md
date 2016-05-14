@@ -11,10 +11,10 @@ Iterate through the list of patterns, in order. For each pattern, we've got the 
   * Set of nodes `N` it matches,
   * Decision to be made (`include` or `exclude`) for subtrees represented by nodes `N` (rooted at them).
 
-Now for the roots of those subtrees (so every node `n` within `N`) remember two pieces of information:
+Now, for the roots of those subtrees (so every node `n` within `N`), remember two pieces of information:
 
   1. Decision (`include` or `exclude`),
-  2. Point in time `t` (equal for all nodes in `N` but later than for the previous pattern and earlier than for the next pattern).
+  2. Point in time (equal for all nodes in `N` but later than for the previous pattern and earlier than for the next pattern).
 
 #### Part 2
 Once the list of patterns is processed, unwanted nodes can be excluded from the tree `T`. Note that although we don't have all the information for each node explicitly stored within `D`, we can infer it.
