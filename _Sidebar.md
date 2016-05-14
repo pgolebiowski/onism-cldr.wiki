@@ -9,3 +9,6 @@
 
 ## Use cases
 * [Hebrew month names](Hebrew-month-names)
+
+## Other
+* [The meaning of Onism](Onism)
