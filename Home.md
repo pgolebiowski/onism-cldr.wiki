@@ -13,4 +13,4 @@ Welcome to the Onism.Cldr wiki!
 * [Hebrew month names](Hebrew-month-names)
 
 ## Other
-* [The meaning of Onism](Onism)
+* [The meaning of Onism](The-meaning-of-Onism)
