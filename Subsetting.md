@@ -22,3 +22,19 @@ Once the list of patterns is processed, unwanted nodes can be excluded from the 
 Traverse the `T` in post-order to remove unwanted nodes. Visiting a node `n`, if it has been explicitly assigned a decision `d` in `D` and this decision is **newer** than the decision for the parent of `n`, then take `d`. Otherwise, inherit the decision from the parent. Note this decision inferring is a memory and performance optimization, because many nodes weren't processed and haven't had any decisions assigned in `D`.
 
 Now the actual post-order action: if a node does not have any children and the decision is to exclude it - remove it from the parent. This will do a bottom-up cleanup on a tree.
+
+## Analysis
+
+#### Performance
+Pessimistically, the set of nodes `N` matched by a pattern can be equal to all the nodes in `T`. In that case, the complexity of part 1 is `O(number of patterns * number of nodes in T)`. This is the same complexity we would get for a naive algorithm that processes the entire list of patterns for every single node in  `T`, storing decisions explicitly.
+
+However, this *worst* case occurs only when all the patterns match all the nodes **explicitly**. That doesn't make much sense. For example, if someone wants to exclude all the nodes under `main`, pattern `main.*` should be used, because it matches only the children of the `main` node. If those children are removed - their children will not be in T, obviously. Using `main..` would result in matching **all descendants explicitly**. Overkill.
+
+In the optimistic case each pattern matches exactly one node. This is much closer to the reality and has the complexity `O(number of patterns * height of T)`.
+
+Part 2 is simply a single post-order traversal, which has complexity `Θ(number of nodes in T)`.
+
+#### Memory
+Pessimistically, if all the nodes are matched explicitly by some patterns, the size of the decision dictionary will be `O(number of nodes in T)`, thus resulting in total memory usage `O(2*(number of nodes in T) + number of patterns)`.
+
+Optimistically (when each pattern matches one node), only one element is added/updated in the decision dictionary for each pattern. Thus, the complexity is `O(number of nodes in T + 2*(number of patterns))`.
