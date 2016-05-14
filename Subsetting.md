@@ -1,5 +1,5 @@
 ## Problem
-Given a tree `T` and a list of patterns `P`, exclude all the subtrees according to [patterns specification](Patterns).
+Given a tree `T` and a list of patterns `P`, exclude all the subtrees according to the [patterns specification](Patterns).
 
 ## Algorithm
 
