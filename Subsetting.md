@@ -1,9 +1,7 @@
-# Subsetting
+## Problem
+Given a tree `T` and a list of patterns `P`, exclude all the subtrees according to [patterns specification](Patterns).
 
-### Problem
-Given a tree `T` and a list of patterns `P`, exclude all the subtrees according to the behavior specified in [Patterns](Patterns).
-
-### Algorithm
+## Algorithm
 
 #### Part 1
 Let `D` be a dictionary that remembers decisions (`include` or `exclude`) for nodes. This dictionary will be used later when traversing the tree `T` in post-order.
