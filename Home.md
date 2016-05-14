@@ -2,6 +2,7 @@ Welcome to the Onism.Cldr wiki!
 
 ## Basics
 * [Getting started](Getting-started)
+* [What is CLDR?](What-is-CLDR?)
 * [CLDR JSON data](CLDR-JSON-data)
 
 ## Formats
