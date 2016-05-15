@@ -13,7 +13,7 @@
 
 ## Algorithms
 * [Subsetting algorithm](Subsetting-algorithm)
-* [CldrTree data structure](CldrTree-data-structure)
+* [Solving CLDR data redundancy](Solving-CLDR-data-redundancy)
 
 ## Other
 * [The meaning of Onism](The-meaning-of-Onism)
