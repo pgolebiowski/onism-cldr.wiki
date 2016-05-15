@@ -15,7 +15,7 @@ Welcome to the Onism.Cldr wiki!
 
 ## Algorithms
 * [Subsetting algorithm](Subsetting-algorithm)
-* [CldrTree data structure](CldrTree-data-structure)
+* [Solving CLDR redundancy](Solving-CLDR-redundancy)
 
 ## Other
 * [The meaning of Onism](The-meaning-of-Onism)
