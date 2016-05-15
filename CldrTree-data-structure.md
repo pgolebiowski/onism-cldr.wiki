@@ -34,7 +34,7 @@ To handle redundancy here we need to do some reorganization in the tree structur
 
   2. Remove yellowish circles (the paths are shortened by one element in the middle - greenish triangles are now directly under the root).
 
-  3. Merge greenish triangles so that the resulting supertriangle contains all the paths of that these greenish triangles had previously. So all the greenish triangles can be considered as its subtriangles.
+  3. Merge greenish triangles so that the resulting supertriangle contains all the paths of these greenish triangles. So all the greenish triangles can be considered as its subtriangles.
 
   4. Of course, while we can merge branches easily, for leaves we need a different scenario. All the leaf values will now be stored in their parents (so each greenish square goes to his parent). After triangle merging such ex-leaf parents contain sets of values (from various locales). Here a new `Dictionary<int, int>` comes in handy. It will be a mapping between locale identifiers and value identifiers.
 
