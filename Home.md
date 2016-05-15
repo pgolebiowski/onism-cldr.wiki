@@ -13,5 +13,8 @@ Welcome to the Onism.Cldr wiki!
 ## Use cases
 * [Hebrew month names](Hebrew-month-names)
 
+## Internals
+* [Subsetting algorithm](Subsetting-algorithm)
+
 ## Other
 * [The meaning of Onism](The-meaning-of-Onism)

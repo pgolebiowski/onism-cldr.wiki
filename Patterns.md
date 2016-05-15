@@ -23,6 +23,8 @@ When Onism sees a JPath preceded with `!`:
 
 > Let's find nodes matched by the JPath. Unmark them and all their descendant nodes from being excluded.
 
+If you're interested in knowing how the subsetting algorithm works, click [here](Subsetting-algorithm).
+
 ## Examples
 
 #### Simple
