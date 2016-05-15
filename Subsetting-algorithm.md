@@ -19,7 +19,7 @@ Now, for the roots of those subtrees (so every node `n` within `N`), remember tw
 #### Part 2
 Once the list of patterns is processed, unwanted nodes can be excluded from the tree `T`. Note that although we don't have all the information for each node explicitly stored within `D`, we can infer it.
 
-Traverse the `T` in post-order to remove unwanted nodes. Visiting a node `n`, if it has been explicitly assigned a decision `d` in `D` and this decision is **newer** than the decision for the parent of `n`, then take `d`. Otherwise, inherit the decision from the parent. Note this decision inferring is a memory and performance optimization, because many nodes weren't processed and haven't had any decisions assigned in `D`.
+Traverse the `T` in post-order to remove unwanted nodes. Visiting a node `n`, if it has been explicitly assigned a decision `d` in `D` and this decision is **newer** (so more up-to-date) than the decision for the parent of `n`, then take `d`. Otherwise, inherit the decision from the parent. Note this decision inferring is a memory and performance optimization, because many nodes weren't processed and haven't had any decisions assigned in `D`.
 
 Now the actual post-order action: if a node does not have any children and the decision is to exclude it - remove it from the parent. This will do a bottom-up cleanup on a tree.
 
