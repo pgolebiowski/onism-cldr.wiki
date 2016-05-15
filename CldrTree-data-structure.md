@@ -36,7 +36,7 @@ To handle redundancy here we need to do some reorganization in the tree structur
 
   3. Merge greenish triangles so that the resulting supertriangle contains all the paths of these greenish triangles. So all the greenish triangles can be considered as its subtriangles.
 
-  4. Of course, while we can merge branches easily, for leaves we need a different scenario. All the leaf values will now be stored in their parents (so each greenish square goes to his parent). After triangle merging such ex-leaf parents contain sets of values (from various locales). Here a new `Dictionary<int, int>` comes in handy. It will be a mapping between locale identifiers and value identifiers.
+  4. Of course, while we can merge branches easily, for leaves we need a different scenario. All the leaf values will now be stored in their parents (so each greenish square goes to his parent). After triangle merging, such ex-leaf parents contain sets of values (from various locales). Here a new `Dictionary<int, int>` comes in handy. It will be a mapping between locale identifiers and value identifiers.
 
 #### Comment
 This structure can be further optimized, using relationships between locales and introducing a fallback strategy - some values could be removed and inherited from other locales, if they're same. But this is another story - the problem with redundancy is solved.
