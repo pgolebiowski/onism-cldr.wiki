@@ -11,7 +11,7 @@
 ## Use cases
 * [Hebrew month names](Hebrew-month-names)
 
-## Internals
+## Algorithms
 * [Subsetting algorithm](Subsetting-algorithm)
 
 ## Other
