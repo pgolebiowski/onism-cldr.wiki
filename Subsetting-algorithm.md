@@ -6,7 +6,7 @@ Given a tree `T` and a list of patterns `P`, exclude all the subtrees according 
 #### Part 1
 Let `D` be a dictionary that remembers decisions (`include` or `exclude`) for nodes. This dictionary will be used later when traversing the tree `T` in post-order.
 
-Iterate through the list of patterns, in order. For each pattern, we've got the following information:
+Iterate through the list of patterns, in sequence. For each pattern, we've got the following information:
 
   * Set of nodes `N` it matches,
   * Decision to be made (`include` or `exclude`) for subtrees represented by nodes `N` (rooted at them).
