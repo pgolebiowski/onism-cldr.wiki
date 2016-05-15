@@ -23,7 +23,9 @@ If the CLDR JSON data was merged naively, a huge tree with lots of redundancy wo
 ## Solution
 
 #### Value redundancy
-Considering leaves of the tree, many values are duplicated. There is an easy and straightforward way to handle this: string interning. It is implemented simply by storing `Dictionary<string, int>` in the root (orange pentagon). This will be a mapping between `string` values and their newly assigned unique identifiers. All leaves will now store `ints` instead of `strings`.
+Considering leaves of the tree, many values are duplicated. There is an easy and straightforward way to handle this: string interning. It can be implemented simply by storing `List<string>` in the root (orange pentagon). This will be a mapping between `string` values and their newly assigned unique identifiers (indexes). All leaves will now store `ints` instead of `strings`.
+
+It is true that finding the identifier of a certain `string` is very non-optimal. The worst case means iterating through the entire array. However, it doesn't really matter, because once the tree is created, the set of strings is fixed. Lookup will be performed only by identifiers found in the leaves (so by indexes). Which is blindingly fast. And definitely optimal.
 
 #### Subtree-without-values redundancy
 To handle redundancy here we need to do some reorganization in the tree structure.
