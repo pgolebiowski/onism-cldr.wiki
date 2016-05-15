@@ -9,12 +9,12 @@ Let `D` be a dictionary that remembers decisions (`include` or `exclude`) for no
 Iterate through the list of patterns, in sequence. For each pattern, we've got the following information:
 
   * Set of nodes `N` it matches,
-  * Decision to be made (`include` or `exclude`) for subtrees represented by nodes `N` (rooted at them).
+  * Decision to be made (`include` or `exclude`) for subtrees specified by nodes in `N`.
 
-Now, for the roots of those subtrees (so every node `n` within `N`), remember two pieces of information:
+Now, for the roots of those subtrees (so every node `n` within `N`), remember two pieces of information in the dictionary `D`:
 
   1. Decision (`include` or `exclude`),
-  2. Point in time (equal for all nodes in `N` but later than for the previous pattern and earlier than for the next pattern).
+  2. *Point in time* - index of the current pattern (so a number greater than for the previous pattern and lesser than for the next pattern).
 
 #### Part 2
 Once the list of patterns is processed, unwanted nodes can be excluded from the tree `T`. Note that although we don't have all the information for each node explicitly stored within `D`, we can infer it.
@@ -26,7 +26,7 @@ Now the actual post-order action: if a node does not have any children and the d
 ## Analysis
 
 #### Performance
-Pessimistically, the set of nodes `N` matched by a pattern can be equal to all the nodes in `T`. In that case, the complexity of part 1 is `O(number of patterns * number of nodes in T)`. This is the same complexity we would get for a naive algorithm that processes the entire list of patterns for every single node in  `T`, storing decisions explicitly.
+Pessimistically, the set of nodes `N` matched by a pattern can contain all the nodes in `T`. In that case, the complexity of part 1 is `O(number of patterns * number of nodes in T)`. This is the same complexity we would get for a naive algorithm that processes the entire list of patterns for every single node in `T`, storing decisions explicitly.
 
 However, this *worst* case occurs only when all the patterns match all the nodes **explicitly**. That doesn't make much sense. For example, if someone wants to exclude all the nodes under `main`, pattern `main.*` should be used, because it matches only the children of the `main` node. If those children are removed - their children will not be in T, obviously. Using `main..` would result in matching **all descendants explicitly**. Overkill.
 
@@ -35,6 +35,6 @@ In the optimistic case each pattern matches exactly one node. This is much close
 Part 2 is simply a single post-order traversal, which has complexity `Θ(number of nodes in T)`.
 
 #### Memory
-Pessimistically, if all the nodes are matched explicitly by some patterns, the size of the decision dictionary will be `O(number of nodes in T)`, thus resulting in total memory usage `O(2*(number of nodes in T) + number of patterns)`.
+Pessimistically, if all the nodes are matched explicitly by some patterns, the size of the decision dictionary will be `O(number of nodes in T)`, thus resulting in total memory consumption `O(2*(number of nodes in T) + number of patterns)`.
 
 Optimistically (when each pattern matches one node), only one element is added/updated in the decision dictionary for each pattern. Thus, the complexity is `O(number of nodes in T + 2*(number of patterns))`.
