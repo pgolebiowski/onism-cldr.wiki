@@ -12,9 +12,13 @@ To understand the algorithm, it may be helpful to visualize the process of inclu
   * Darker shades of green and red denote nodes whose statuses are updated in the decision dictionary.
   * Brighter shades of green and red denote nodes whose statuses are inferred.
 
-![](https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-1-2.png)
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-1.png" width= "60%"/></p>
 
-![](https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-3-4.png)
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-2.png" width= "60%"/></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-3.png" width= "60%"/></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-4.png" width= "60%"/></p>
 
 ## Algorithm
 
