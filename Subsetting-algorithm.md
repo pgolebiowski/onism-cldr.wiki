@@ -1,6 +1,21 @@
 ## Problem
 Given a tree `T` and a list of patterns `P`, exclude all the subtrees according to the [patterns specification](Patterns). This, in fact, is writing `gitignore` for trees.
 
+## Visualization
+To understand the algorithm, it may be helpful to visualize the process of including/excluding certain parts of the tree.
+
+#### Legend
+  * Green rectangles represent patterns of `include` type.
+  * Red rectangles represent patterns of `exclude` type.
+  * Texts within rectangles represent the sets of nodes matched by JSON paths of those patterns (not shown).
+  * Yellow circles mark nodes matched by the current pattern. The number inside is *point in time*.
+  * Darker shades of green and red denote nodes whose statuses are updated in the decision dictionary.
+  * Brighter shades of green and red denote nodes whose statuses are inferred.
+
+![](https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-1-2.png)
+
+![](https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-3-4.png)
+
 ## Algorithm
 
 #### Part 1
