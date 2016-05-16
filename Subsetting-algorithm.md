@@ -14,12 +14,13 @@ To understand the algorithm, it may be helpful to visualize the process of inclu
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-0.png" width= "60%"/></p>
 
+---
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-1.png" width= "60%"/></p>
-
+---
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-2.png" width= "60%"/></p>
-
+---
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-3.png" width= "60%"/></p>
-
+---
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/pgolebiowski/onism-cldr/resources/subsetting-4.png" width= "60%"/></p>
 
 ## Algorithm
