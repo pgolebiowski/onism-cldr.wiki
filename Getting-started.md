@@ -45,7 +45,7 @@ The `locale` is the culture you wish to get the value for.
 
 
 [cldr-json-data]:CLDR-JSON-data
-[cldr-json-file-finder]:https://github.com/pgolebiowski/Onism.Cldr/blob/master/src/Onism.Cldr/CldrJsonFileFinder.cs
+[cldr-json-file-finder]:https://github.com/pgolebiowski/Onism.Cldr/blob/master/src/Onism.Cldr/Tools/CldrJsonFileFinder.cs
 [patterns]:Patterns
 [cldr-tree]:CLDR-tree
 [cldr-tree-path]:CLDR-tree-path
